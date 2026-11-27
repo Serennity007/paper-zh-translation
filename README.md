@@ -23,7 +23,7 @@ cp -r paper-zh-translation ~/.claude/skills/
 cp -r paper-zh-translation ~/.agents/skills/
 ```
 
-依赖：`pip install -r requirements.txt`（PyMuPDF ≥ 1.24、fonttools，Python 3.11 实测；无需任何 API key，全程本地）。三个脚本也能脱离 Agent 单独跑。
+依赖：`pip install -r requirements.txt`（PyMuPDF ≥ 1.24.3、fonttools，Python 3.11 实测；无需任何 API key，全程本地）。三个脚本也能脱离 Agent 单独跑。
 
 ## 什么时候用 / 不要用
 

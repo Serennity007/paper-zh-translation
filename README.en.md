@@ -23,7 +23,7 @@ cp -r paper-zh-translation ~/.claude/skills/
 cp -r paper-zh-translation ~/.agents/skills/
 ```
 
-Requirements: `pip install -r requirements.txt` (PyMuPDF ≥ 1.24, fonttools; tested on Python 3.11; no API keys, everything runs locally). The three scripts also work on their own, without an agent.
+Requirements: `pip install -r requirements.txt` (PyMuPDF ≥ 1.24.3, fonttools; tested on Python 3.11; no API keys, everything runs locally). The three scripts also work on their own, without an agent.
 
 ## When to use it / when not to
 
